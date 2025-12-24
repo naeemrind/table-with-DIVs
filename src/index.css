@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+.TABLE_PARENT {
+  @apply overflow-hidden mx-auto md:border-2 md:border-zinc-300 md:rounded-lg md:max-w-[1100px] shadow-md;
+}
+
+.header {
+  @apply border-b grid md:grid-cols-4 max-md:hidden max-w-full mx-auto;
+}
+
+.header-item {
+  @apply py-2 px-4 font-semibold;
+}
+
+.tbody {
+  @apply max-md:my-3 max-md:py-3 max-md:mx-1.5 max-md:bg-zinc-100 max-md:border max-md:border-zinc-300 md:border-b md:border-b-zinc-400 grid md:grid-cols-4 max-w-full mx-auto max-md:rounded-xl;
+}
+
+.tbody:last-child {
+  @apply md:border-transparent;
+}
+
+.tbody:nth-child(even) {
+  @apply md:bg-zinc-50;
+}
+
+.body-item {
+  @apply py-2.5 px-4 max-md:py-3 flex justify-between max-md:text-sm;
+}
+
+.header-for-mobile {
+  @apply font-semibold md:hidden;
+}
